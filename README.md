@@ -5,9 +5,9 @@ Tracking my career goals, projects and progress.
 ## Snapshot
 
 - **Current role:** _to fill in_
-- **Target role:** _to fill in_
-- **Target date:** _to fill in_
-- **Current focus:** _to fill in_
+- **Target role:** Data Engineer
+- **Study plan target:** all three projects done by 2027-03-28
+- **Current focus:** Level 0, Warm-up (target 2027-01-03)
 
 ## Contents
 
